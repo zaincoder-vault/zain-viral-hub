@@ -1,6 +1,51 @@
 {
-  "last_updated": "02 Dec 2026, 04:55 AM",
+  "last_updated": "02 Dec 2026, 08:03 AM",
   "videos": [
+    {
+      "id": "DSqUG7mrdyA",
+      "platform": "youtube",
+      "type": "video",
+      "title": "FREE FIRE TOURNAMENT HIGHLIGHTS 🔥|| FT.SWARUP FF",
+      "thumbnail": "https://i.ytimg.com/vi/DSqUG7mrdyA/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/DSqUG7mrdyA?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-02 08:03"
+    },
+    {
+      "id": "ERuO3WYXgSE",
+      "platform": "youtube",
+      "type": "video",
+      "title": "4v4 WAGERED HIGHLIGHTS! ❤️ 1920x1080😏👑 Free Fire 4v4 Highlights (MSI 5.9 FREEFIRE 4v4) @spidmcX",
+      "thumbnail": "https://i.ytimg.com/vi/ERuO3WYXgSE/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/ERuO3WYXgSE?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-02 08:03"
+    },
+    {
+      "id": "3naLR1O4oFE",
+      "platform": "youtube",
+      "type": "video",
+      "title": "24kGoldn - Mood ❤️ ( FreeFire Highlights )",
+      "thumbnail": "https://i.ytimg.com/vi/3naLR1O4oFE/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/3naLR1O4oFE?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-02 08:03"
+    },
+    {
+      "id": "oCs55ChY45s",
+      "platform": "youtube",
+      "type": "video",
+      "title": "Insane Drive 🍷 Free Fire Highlights",
+      "thumbnail": "https://i.ytimg.com/vi/oCs55ChY45s/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/oCs55ChY45s?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-02 08:03"
+    },
+    {
+      "id": "skfF8FcUXhY",
+      "platform": "youtube",
+      "type": "video",
+      "title": "Tavenchi - Spotlight 🔥 FreeFire Highlights",
+      "thumbnail": "https://i.ytimg.com/vi/skfF8FcUXhY/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/skfF8FcUXhY?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-02 08:03"
+    },
     {
       "id": "Op9WmciPHF8",
       "platform": "youtube",
@@ -26,15 +71,6 @@
       "title": "Best Highlights Song Ruok Free Fire. ❤️ EP.2 (No Copyright) 2021",
       "thumbnail": "https://i.ytimg.com/vi/DzPtEqXRpBY/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/DzPtEqXRpBY?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-02 04:55"
-    },
-    {
-      "id": "skfF8FcUXhY",
-      "platform": "youtube",
-      "type": "video",
-      "title": "Tavenchi - Spotlight 🔥 FreeFire Highlights",
-      "thumbnail": "https://i.ytimg.com/vi/skfF8FcUXhY/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/skfF8FcUXhY?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-02 04:55"
     },
     {
@@ -83,15 +119,6 @@
       "added_at": "2026-12-01 19:45"
     },
     {
-      "id": "DSqUG7mrdyA",
-      "platform": "youtube",
-      "type": "video",
-      "title": "FREE FIRE TOURNAMENT HIGHLIGHTS 🔥|| FT.SWARUP FF",
-      "thumbnail": "https://i.ytimg.com/vi/DSqUG7mrdyA/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/DSqUG7mrdyA?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-01 08:06"
-    },
-    {
       "id": "nytyBQdL4KU",
       "platform": "youtube",
       "type": "video",
@@ -99,33 +126,6 @@
       "thumbnail": "https://i.ytimg.com/vi/nytyBQdL4KU/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/nytyBQdL4KU?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-01 04:47"
-    },
-    {
-      "id": "ERuO3WYXgSE",
-      "platform": "youtube",
-      "type": "video",
-      "title": "4v4 WAGERED HIGHLIGHTS! ❤️ 1920x1080😏👑 Free Fire 4v4 Highlights (MSI 5.9 FREEFIRE 4v4) @spidmcX",
-      "thumbnail": "https://i.ytimg.com/vi/ERuO3WYXgSE/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/ERuO3WYXgSE?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-01 01:08"
-    },
-    {
-      "id": "3naLR1O4oFE",
-      "platform": "youtube",
-      "type": "video",
-      "title": "24kGoldn - Mood ❤️ ( FreeFire Highlights )",
-      "thumbnail": "https://i.ytimg.com/vi/3naLR1O4oFE/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/3naLR1O4oFE?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-01 01:08"
-    },
-    {
-      "id": "oCs55ChY45s",
-      "platform": "youtube",
-      "type": "video",
-      "title": "Insane Drive 🍷 Free Fire Highlights",
-      "thumbnail": "https://i.ytimg.com/vi/oCs55ChY45s/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/oCs55ChY45s?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-01 01:08"
     },
     {
       "id": "KdToCFyWGmk",
@@ -391,13 +391,13 @@
   ],
   "shorts": [
     {
-      "id": "3orVSR-EKWA",
+      "id": "rFQoI9bQstI",
       "platform": "youtube",
       "type": "short",
-      "title": "Sahiba Song Free Fire Montage ❤️ | Free Fire Song | Free Fire Status ",
-      "thumbnail": "https://i.ytimg.com/vi/3orVSR-EKWA/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/3orVSR-EKWA?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-02 04:55"
+      "title": "Kabhi Jo Badal Barse | Free Fire WhatsApp Status | Free Fire Sad Status | Wave Ff",
+      "thumbnail": "https://i.ytimg.com/vi/rFQoI9bQstI/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/rFQoI9bQstI?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-02 08:02"
     },
     {
       "id": "IBD012sNBDo",
@@ -406,7 +406,7 @@
       "title": "HABIBI🐪🔥 | Habibi Slowed Reverb | pubg montage edit | pubg WhatsApp status | pubg status |",
       "thumbnail": "https://i.ytimg.com/vi/IBD012sNBDo/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/IBD012sNBDo?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-02 04:55"
+      "added_at": "2026-12-02 08:03"
     },
     {
       "id": "bdFuAXURuSc",
@@ -415,6 +415,78 @@
       "title": "3 2 1 BANG | PUBG Mobile Best Editing",
       "thumbnail": "https://i.ytimg.com/vi/bdFuAXURuSc/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/bdFuAXURuSc?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-02 08:03"
+    },
+    {
+      "id": "zKZbVe5t_E0",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Humnava mere short Pubg edit 💕 | You will love this | @BaroodGaming @SiddhaGaming",
+      "thumbnail": "https://i.ytimg.com/vi/zKZbVe5t_E0/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/zKZbVe5t_E0?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-02 08:03"
+    },
+    {
+      "id": "LyXcgjj1x2A",
+      "platform": "youtube",
+      "type": "short",
+      "title": "I am beggin - PUBG montage - gameplay edit🔥",
+      "thumbnail": "https://i.ytimg.com/vi/LyXcgjj1x2A/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/LyXcgjj1x2A?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-02 08:03"
+    },
+    {
+      "id": "eW8jmH116wM",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Serena - Safari Best Beat Sync Edit Pubg Mobile Montage | Road to 100k | 69 JOKER",
+      "thumbnail": "https://i.ytimg.com/vi/eW8jmH116wM/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/eW8jmH116wM?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-02 08:03"
+    },
+    {
+      "id": "xwizsi2BThw",
+      "platform": "youtube",
+      "type": "short",
+      "title": "#pubg mobile #bome #gameplay #edit #shorts ",
+      "thumbnail": "https://i.ytimg.com/vi/xwizsi2BThw/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/xwizsi2BThw?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-02 08:03"
+    },
+    {
+      "id": "zI_Tw_rDjNM",
+      "platform": "youtube",
+      "type": "short",
+      "title": "How To Get ANIME Clips For Editing!",
+      "thumbnail": "https://i.ytimg.com/vi/zI_Tw_rDjNM/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/zI_Tw_rDjNM?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-02 08:03"
+    },
+    {
+      "id": "9_VAGhAdne8",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Jujutsu Kaisen \"Toji\" - MONTAGEM RUGADA [Edit/AMV]!🔥",
+      "thumbnail": "https://i.ytimg.com/vi/9_VAGhAdne8/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/9_VAGhAdne8?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-02 08:03"
+    },
+    {
+      "id": "ZBFAArD1SkQ",
+      "platform": "youtube",
+      "type": "short",
+      "title": "#shorts #gaming #viral #gamingclips",
+      "thumbnail": "https://i.ytimg.com/vi/ZBFAArD1SkQ/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/ZBFAArD1SkQ?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-02 08:03"
+    },
+    {
+      "id": "3orVSR-EKWA",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Sahiba Song Free Fire Montage ❤️ | Free Fire Song | Free Fire Status ",
+      "thumbnail": "https://i.ytimg.com/vi/3orVSR-EKWA/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/3orVSR-EKWA?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-02 04:55"
     },
     {
@@ -427,48 +499,12 @@
       "added_at": "2026-12-02 04:55"
     },
     {
-      "id": "zKZbVe5t_E0",
-      "platform": "youtube",
-      "type": "short",
-      "title": "Humnava mere short Pubg edit 💕 | You will love this | @BaroodGaming @SiddhaGaming",
-      "thumbnail": "https://i.ytimg.com/vi/zKZbVe5t_E0/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/zKZbVe5t_E0?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-02 04:55"
-    },
-    {
-      "id": "LyXcgjj1x2A",
-      "platform": "youtube",
-      "type": "short",
-      "title": "I am beggin - PUBG montage - gameplay edit🔥",
-      "thumbnail": "https://i.ytimg.com/vi/LyXcgjj1x2A/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/LyXcgjj1x2A?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-02 04:55"
-    },
-    {
       "id": "HeEdXv3gtVs",
       "platform": "youtube",
       "type": "short",
       "title": "Talking To The MOON 🌝 | Short PUBG edit 💕 | @BaroodGaming @TonySama95",
       "thumbnail": "https://i.ytimg.com/vi/HeEdXv3gtVs/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/HeEdXv3gtVs?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-02 04:55"
-    },
-    {
-      "id": "zI_Tw_rDjNM",
-      "platform": "youtube",
-      "type": "short",
-      "title": "How To Get ANIME Clips For Editing!",
-      "thumbnail": "https://i.ytimg.com/vi/zI_Tw_rDjNM/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/zI_Tw_rDjNM?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-02 04:55"
-    },
-    {
-      "id": "9_VAGhAdne8",
-      "platform": "youtube",
-      "type": "short",
-      "title": "Jujutsu Kaisen \"Toji\" - MONTAGEM RUGADA [Edit/AMV]!🔥",
-      "thumbnail": "https://i.ytimg.com/vi/9_VAGhAdne8/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/9_VAGhAdne8?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-02 04:55"
     },
     {
@@ -481,15 +517,6 @@
       "added_at": "2026-12-02 04:55"
     },
     {
-      "id": "ZBFAArD1SkQ",
-      "platform": "youtube",
-      "type": "short",
-      "title": "#shorts #gaming #viral #gamingclips",
-      "thumbnail": "https://i.ytimg.com/vi/ZBFAArD1SkQ/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/ZBFAArD1SkQ?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-02 04:55"
-    },
-    {
       "id": "WVAT8oEviFk",
       "platform": "youtube",
       "type": "short",
@@ -497,15 +524,6 @@
       "thumbnail": "https://i.ytimg.com/vi/WVAT8oEviFk/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/WVAT8oEviFk?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-02 04:55"
-    },
-    {
-      "id": "rFQoI9bQstI",
-      "platform": "youtube",
-      "type": "short",
-      "title": "Kabhi Jo Badal Barse | Free Fire WhatsApp Status | Free Fire Sad Status | Wave Ff",
-      "thumbnail": "https://i.ytimg.com/vi/rFQoI9bQstI/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/rFQoI9bQstI?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-02 01:34"
     },
     {
       "id": "IeQJoUUYmso",
@@ -571,30 +589,12 @@
       "added_at": "2026-12-01 16:44"
     },
     {
-      "id": "eW8jmH116wM",
-      "platform": "youtube",
-      "type": "short",
-      "title": "Serena - Safari Best Beat Sync Edit Pubg Mobile Montage | Road to 100k | 69 JOKER",
-      "thumbnail": "https://i.ytimg.com/vi/eW8jmH116wM/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/eW8jmH116wM?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-01 11:11"
-    },
-    {
       "id": "q55n7v-iSiM",
       "platform": "youtube",
       "type": "short",
       "title": "Victory Anthem - Khushi x Lashcarry Free Fire Montage | Free Fire Song | Free Fire Status",
       "thumbnail": "https://i.ytimg.com/vi/q55n7v-iSiM/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/q55n7v-iSiM?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-01 08:06"
-    },
-    {
-      "id": "xwizsi2BThw",
-      "platform": "youtube",
-      "type": "short",
-      "title": "#pubg mobile #bome #gameplay #edit #shorts ",
-      "thumbnail": "https://i.ytimg.com/vi/xwizsi2BThw/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/xwizsi2BThw?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-01 08:06"
     },
     {
