@@ -1,6 +1,15 @@
 {
-  "last_updated": "03 Dec 2026, 04:59 AM",
+  "last_updated": "03 Dec 2026, 08:06 AM",
   "videos": [
+    {
+      "id": "D3YQUpE1h-M",
+      "platform": "youtube",
+      "type": "video",
+      "title": "LOADING...⏳",
+      "thumbnail": "https://i.ytimg.com/vi/D3YQUpE1h-M/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/D3YQUpE1h-M?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-03 08:06"
+    },
     {
       "id": "nytyBQdL4KU",
       "platform": "youtube",
@@ -8,16 +17,7 @@
       "title": "Inimitable! FREE FIRE TOURNAMENT HIGHLIGHTS | Insane Clips 💀☝️",
       "thumbnail": "https://i.ytimg.com/vi/nytyBQdL4KU/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/nytyBQdL4KU?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-03 04:59"
-    },
-    {
-      "id": "DSqUG7mrdyA",
-      "platform": "youtube",
-      "type": "video",
-      "title": "FREE FIRE TOURNAMENT HIGHLIGHTS 🔥|| FT.SWARUP FF",
-      "thumbnail": "https://i.ytimg.com/vi/DSqUG7mrdyA/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/DSqUG7mrdyA?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-03 04:59"
+      "added_at": "2026-12-03 08:06"
     },
     {
       "id": "FeWEdkckLaA",
@@ -26,7 +26,7 @@
       "title": "Pain 💉 (Free Fire Highlights Montage)",
       "thumbnail": "https://i.ytimg.com/vi/FeWEdkckLaA/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/FeWEdkckLaA?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-03 04:59"
+      "added_at": "2026-12-03 08:06"
     },
     {
       "id": "xKwwiyALX5o",
@@ -35,6 +35,24 @@
       "title": "Shotgun Handcam ⚡️ iPhone 8 Plus | Free Fire Highlights 🇧🇷",
       "thumbnail": "https://i.ytimg.com/vi/xKwwiyALX5o/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/xKwwiyALX5o?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-03 08:06"
+    },
+    {
+      "id": "rj8NjzF6fyE",
+      "platform": "youtube",
+      "type": "video",
+      "title": "KING OF GUN SYNC - Time Back | Rama PUBG Mobile",
+      "thumbnail": "https://i.ytimg.com/vi/rj8NjzF6fyE/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/rj8NjzF6fyE?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-03 08:06"
+    },
+    {
+      "id": "DSqUG7mrdyA",
+      "platform": "youtube",
+      "type": "video",
+      "title": "FREE FIRE TOURNAMENT HIGHLIGHTS 🔥|| FT.SWARUP FF",
+      "thumbnail": "https://i.ytimg.com/vi/DSqUG7mrdyA/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/DSqUG7mrdyA?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-03 04:59"
     },
     {
@@ -71,15 +89,6 @@
       "title": "Not Human👽",
       "thumbnail": "https://i.ytimg.com/vi/FLXDQ4D5Ww4/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/FLXDQ4D5Ww4?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-03 01:54"
-    },
-    {
-      "id": "D3YQUpE1h-M",
-      "platform": "youtube",
-      "type": "video",
-      "title": "LOADING...⏳",
-      "thumbnail": "https://i.ytimg.com/vi/D3YQUpE1h-M/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/D3YQUpE1h-M?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-03 01:54"
     },
     {
@@ -162,15 +171,6 @@
       "thumbnail": "https://i.ytimg.com/vi/SJOtCz_1t8Y/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/SJOtCz_1t8Y?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-02 16:53"
-    },
-    {
-      "id": "rj8NjzF6fyE",
-      "platform": "youtube",
-      "type": "video",
-      "title": "KING OF GUN SYNC - Time Back | Rama PUBG Mobile",
-      "thumbnail": "https://i.ytimg.com/vi/rj8NjzF6fyE/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/rj8NjzF6fyE?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-02 13:48"
     },
     {
       "id": "oCs55ChY45s",
@@ -391,13 +391,22 @@
   ],
   "shorts": [
     {
+      "id": "3orVSR-EKWA",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Sahiba Song Free Fire Montage ❤️ | Free Fire Song | Free Fire Status ",
+      "thumbnail": "https://i.ytimg.com/vi/3orVSR-EKWA/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/3orVSR-EKWA?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-03 08:06"
+    },
+    {
       "id": "IBD012sNBDo",
       "platform": "youtube",
       "type": "short",
       "title": "HABIBI🐪🔥 | Habibi Slowed Reverb | pubg montage edit | pubg WhatsApp status | pubg status |",
       "thumbnail": "https://i.ytimg.com/vi/IBD012sNBDo/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/IBD012sNBDo?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-03 04:59"
+      "added_at": "2026-12-03 08:06"
     },
     {
       "id": "bdFuAXURuSc",
@@ -406,7 +415,7 @@
       "title": "3 2 1 BANG | PUBG Mobile Best Editing",
       "thumbnail": "https://i.ytimg.com/vi/bdFuAXURuSc/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/bdFuAXURuSc?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-03 04:59"
+      "added_at": "2026-12-03 08:06"
     },
     {
       "id": "eW8jmH116wM",
@@ -415,7 +424,43 @@
       "title": "Serena - Safari Best Beat Sync Edit Pubg Mobile Montage | Road to 100k | 69 JOKER",
       "thumbnail": "https://i.ytimg.com/vi/eW8jmH116wM/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/eW8jmH116wM?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-03 04:59"
+      "added_at": "2026-12-03 08:06"
+    },
+    {
+      "id": "IeQJoUUYmso",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Pubg Sad Status 💔||Bewafa Sad Status 🥀😓||Pubg WhatsApp Status",
+      "thumbnail": "https://i.ytimg.com/vi/IeQJoUUYmso/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/IeQJoUUYmso?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-03 08:06"
+    },
+    {
+      "id": "P8vV6OXkDpg",
+      "platform": "youtube",
+      "type": "short",
+      "title": "PUBG MOBILE | SMOOTH AS BUTTER",
+      "thumbnail": "https://i.ytimg.com/vi/P8vV6OXkDpg/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/P8vV6OXkDpg?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-03 08:06"
+    },
+    {
+      "id": "KcFwQdezw4o",
+      "platform": "youtube",
+      "type": "short",
+      "title": "PUBG MOBILE | New X-Suit Phoenixtra X-Suit coming at 4/3",
+      "thumbnail": "https://i.ytimg.com/vi/KcFwQdezw4o/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/KcFwQdezw4o?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-03 08:06"
+    },
+    {
+      "id": "lm47T73ARgI",
+      "platform": "youtube",
+      "type": "short",
+      "title": "KEEP UP - TOJI Jujutsu kaisen S2 - [AMV/Edit] 4K",
+      "thumbnail": "https://i.ytimg.com/vi/lm47T73ARgI/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/lm47T73ARgI?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-03 08:06"
     },
     {
       "id": "LyXcgjj1x2A",
@@ -427,48 +472,12 @@
       "added_at": "2026-12-03 04:59"
     },
     {
-      "id": "IeQJoUUYmso",
-      "platform": "youtube",
-      "type": "short",
-      "title": "Pubg Sad Status 💔||Bewafa Sad Status 🥀😓||Pubg WhatsApp Status",
-      "thumbnail": "https://i.ytimg.com/vi/IeQJoUUYmso/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/IeQJoUUYmso?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-03 04:59"
-    },
-    {
-      "id": "lm47T73ARgI",
-      "platform": "youtube",
-      "type": "short",
-      "title": "KEEP UP - TOJI Jujutsu kaisen S2 - [AMV/Edit] 4K",
-      "thumbnail": "https://i.ytimg.com/vi/lm47T73ARgI/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/lm47T73ARgI?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-03 04:59"
-    },
-    {
-      "id": "3orVSR-EKWA",
-      "platform": "youtube",
-      "type": "short",
-      "title": "Sahiba Song Free Fire Montage ❤️ | Free Fire Song | Free Fire Status ",
-      "thumbnail": "https://i.ytimg.com/vi/3orVSR-EKWA/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/3orVSR-EKWA?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-03 01:54"
-    },
-    {
       "id": "96OHI4R9pm8",
       "platform": "youtube",
       "type": "short",
       "title": "PUBG MOBILE | Core Circle Mode Clip Highlights #Shorts",
       "thumbnail": "https://i.ytimg.com/vi/96OHI4R9pm8/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/96OHI4R9pm8?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-03 01:54"
-    },
-    {
-      "id": "P8vV6OXkDpg",
-      "platform": "youtube",
-      "type": "short",
-      "title": "PUBG MOBILE | SMOOTH AS BUTTER",
-      "thumbnail": "https://i.ytimg.com/vi/P8vV6OXkDpg/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/P8vV6OXkDpg?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-03 01:54"
     },
     {
@@ -839,15 +848,6 @@
       "thumbnail": "https://i.ytimg.com/vi/yCU-JWnxGQU/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/yCU-JWnxGQU?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-11-29 00:39"
-    },
-    {
-      "id": "KcFwQdezw4o",
-      "platform": "youtube",
-      "type": "short",
-      "title": "PUBG MOBILE | New X-Suit Phoenixtra X-Suit coming at 4/3",
-      "thumbnail": "https://i.ytimg.com/vi/KcFwQdezw4o/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/KcFwQdezw4o?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-11-28 15:36"
     },
     {
       "id": "9hChcup2fpA",
