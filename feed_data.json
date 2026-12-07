@@ -1,15 +1,6 @@
 {
-  "last_updated": "07 Dec 2026, 12:44 AM",
+  "last_updated": "07 Dec 2026, 03:56 AM",
   "videos": [
-    {
-      "id": "skfF8FcUXhY",
-      "platform": "youtube",
-      "type": "video",
-      "title": "Tavenchi - Spotlight 🔥 FreeFire Highlights",
-      "thumbnail": "https://i.ytimg.com/vi/skfF8FcUXhY/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/skfF8FcUXhY?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-07 00:43"
-    },
     {
       "id": "oCs55ChY45s",
       "platform": "youtube",
@@ -17,7 +8,16 @@
       "title": "Insane Drive 🍷 Free Fire Highlights",
       "thumbnail": "https://i.ytimg.com/vi/oCs55ChY45s/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/oCs55ChY45s?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-07 00:43"
+      "added_at": "2026-12-07 03:56"
+    },
+    {
+      "id": "xKwwiyALX5o",
+      "platform": "youtube",
+      "type": "video",
+      "title": "Shotgun Handcam ⚡️ iPhone 8 Plus | Free Fire Highlights 🇧🇷",
+      "thumbnail": "https://i.ytimg.com/vi/xKwwiyALX5o/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/xKwwiyALX5o?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-07 03:56"
     },
     {
       "id": "D3YQUpE1h-M",
@@ -26,6 +26,33 @@
       "title": "LOADING...⏳",
       "thumbnail": "https://i.ytimg.com/vi/D3YQUpE1h-M/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/D3YQUpE1h-M?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-07 03:56"
+    },
+    {
+      "id": "Jntt664kCsQ",
+      "platform": "youtube",
+      "type": "video",
+      "title": "FREE FIRE TOURNAMENT HIGHLIGHTS 💫 || FT.HACKER",
+      "thumbnail": "https://i.ytimg.com/vi/Jntt664kCsQ/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/Jntt664kCsQ?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-07 03:56"
+    },
+    {
+      "id": "FeWEdkckLaA",
+      "platform": "youtube",
+      "type": "video",
+      "title": "Pain 💉 (Free Fire Highlights Montage)",
+      "thumbnail": "https://i.ytimg.com/vi/FeWEdkckLaA/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/FeWEdkckLaA?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-07 03:56"
+    },
+    {
+      "id": "skfF8FcUXhY",
+      "platform": "youtube",
+      "type": "video",
+      "title": "Tavenchi - Spotlight 🔥 FreeFire Highlights",
+      "thumbnail": "https://i.ytimg.com/vi/skfF8FcUXhY/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/skfF8FcUXhY?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-07 00:43"
     },
     {
@@ -47,15 +74,6 @@
       "added_at": "2026-12-07 00:43"
     },
     {
-      "id": "xKwwiyALX5o",
-      "platform": "youtube",
-      "type": "video",
-      "title": "Shotgun Handcam ⚡️ iPhone 8 Plus | Free Fire Highlights 🇧🇷",
-      "thumbnail": "https://i.ytimg.com/vi/xKwwiyALX5o/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/xKwwiyALX5o?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-06 21:37"
-    },
-    {
       "id": "clajpijmYhI",
       "platform": "youtube",
       "type": "video",
@@ -63,15 +81,6 @@
       "thumbnail": "https://i.ytimg.com/vi/clajpijmYhI/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/clajpijmYhI?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-06 21:37"
-    },
-    {
-      "id": "FeWEdkckLaA",
-      "platform": "youtube",
-      "type": "video",
-      "title": "Pain 💉 (Free Fire Highlights Montage)",
-      "thumbnail": "https://i.ytimg.com/vi/FeWEdkckLaA/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/FeWEdkckLaA?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-06 18:35"
     },
     {
       "id": "5vcRiX2Jtfc",
@@ -99,15 +108,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Nzt6JTot6FE/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/Nzt6JTot6FE?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-06 12:45"
-    },
-    {
-      "id": "Jntt664kCsQ",
-      "platform": "youtube",
-      "type": "video",
-      "title": "FREE FIRE TOURNAMENT HIGHLIGHTS 💫 || FT.HACKER",
-      "thumbnail": "https://i.ytimg.com/vi/Jntt664kCsQ/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/Jntt664kCsQ?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-06 09:44"
     },
     {
       "id": "FLXDQ4D5Ww4",
@@ -424,7 +424,7 @@
       "title": "Sahiba Song Free Fire Montage ❤️ | Free Fire Song | Free Fire Status ",
       "thumbnail": "https://i.ytimg.com/vi/3orVSR-EKWA/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/3orVSR-EKWA?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-07 00:43"
+      "added_at": "2026-12-07 03:56"
     },
     {
       "id": "IBD012sNBDo",
@@ -433,7 +433,7 @@
       "title": "HABIBI🐪🔥 | Habibi Slowed Reverb | pubg montage edit | pubg WhatsApp status | pubg status |",
       "thumbnail": "https://i.ytimg.com/vi/IBD012sNBDo/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/IBD012sNBDo?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-07 00:43"
+      "added_at": "2026-12-07 03:56"
     },
     {
       "id": "bdFuAXURuSc",
@@ -442,7 +442,7 @@
       "title": "3 2 1 BANG | PUBG Mobile Best Editing",
       "thumbnail": "https://i.ytimg.com/vi/bdFuAXURuSc/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/bdFuAXURuSc?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-07 00:43"
+      "added_at": "2026-12-07 03:56"
     },
     {
       "id": "LyXcgjj1x2A",
@@ -451,16 +451,7 @@
       "title": "I am beggin - PUBG montage - gameplay edit🔥",
       "thumbnail": "https://i.ytimg.com/vi/LyXcgjj1x2A/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/LyXcgjj1x2A?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-07 00:43"
-    },
-    {
-      "id": "96OHI4R9pm8",
-      "platform": "youtube",
-      "type": "short",
-      "title": "PUBG MOBILE | Core Circle Mode Clip Highlights #Shorts",
-      "thumbnail": "https://i.ytimg.com/vi/96OHI4R9pm8/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/96OHI4R9pm8?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-07 00:43"
+      "added_at": "2026-12-07 03:56"
     },
     {
       "id": "eW8jmH116wM",
@@ -469,7 +460,7 @@
       "title": "Serena - Safari Best Beat Sync Edit Pubg Mobile Montage | Road to 100k | 69 JOKER",
       "thumbnail": "https://i.ytimg.com/vi/eW8jmH116wM/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/eW8jmH116wM?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-07 00:43"
+      "added_at": "2026-12-07 03:56"
     },
     {
       "id": "IeQJoUUYmso",
@@ -478,6 +469,51 @@
       "title": "Pubg Sad Status 💔||Bewafa Sad Status 🥀😓||Pubg WhatsApp Status",
       "thumbnail": "https://i.ytimg.com/vi/IeQJoUUYmso/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/IeQJoUUYmso?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-07 03:56"
+    },
+    {
+      "id": "zI_Tw_rDjNM",
+      "platform": "youtube",
+      "type": "short",
+      "title": "How To Get ANIME Clips For Editing!",
+      "thumbnail": "https://i.ytimg.com/vi/zI_Tw_rDjNM/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/zI_Tw_rDjNM?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-07 03:56"
+    },
+    {
+      "id": "dIvAk_VlM3s",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Gojo Eyes -  Fluxxwave「AMV」4k",
+      "thumbnail": "https://i.ytimg.com/vi/dIvAk_VlM3s/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/dIvAk_VlM3s?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-07 03:56"
+    },
+    {
+      "id": "ZBFAArD1SkQ",
+      "platform": "youtube",
+      "type": "short",
+      "title": "#shorts #gaming #viral #gamingclips",
+      "thumbnail": "https://i.ytimg.com/vi/ZBFAArD1SkQ/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/ZBFAArD1SkQ?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-07 03:56"
+    },
+    {
+      "id": "MiIiHKHZPNA",
+      "platform": "youtube",
+      "type": "short",
+      "title": "100% Viral Your Shorts 😱 || How to grow gaming channel in 2024 - Garena Free Fire 🔥",
+      "thumbnail": "https://i.ytimg.com/vi/MiIiHKHZPNA/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/MiIiHKHZPNA?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-07 03:56"
+    },
+    {
+      "id": "96OHI4R9pm8",
+      "platform": "youtube",
+      "type": "short",
+      "title": "PUBG MOBILE | Core Circle Mode Clip Highlights #Shorts",
+      "thumbnail": "https://i.ytimg.com/vi/96OHI4R9pm8/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/96OHI4R9pm8?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-07 00:43"
     },
     {
@@ -499,30 +535,12 @@
       "added_at": "2026-12-06 21:37"
     },
     {
-      "id": "zI_Tw_rDjNM",
-      "platform": "youtube",
-      "type": "short",
-      "title": "How To Get ANIME Clips For Editing!",
-      "thumbnail": "https://i.ytimg.com/vi/zI_Tw_rDjNM/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/zI_Tw_rDjNM?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-06 18:35"
-    },
-    {
       "id": "KzaJ9IPHHJc",
       "platform": "youtube",
       "type": "short",
       "title": "AAJ KHELENGE BGMI🔥#bgmi #shorts #shortsfeed #gaming #viral #trending",
       "thumbnail": "https://i.ytimg.com/vi/KzaJ9IPHHJc/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/KzaJ9IPHHJc?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-06 18:35"
-    },
-    {
-      "id": "ZBFAArD1SkQ",
-      "platform": "youtube",
-      "type": "short",
-      "title": "#shorts #gaming #viral #gamingclips",
-      "thumbnail": "https://i.ytimg.com/vi/ZBFAArD1SkQ/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/ZBFAArD1SkQ?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-06 18:35"
     },
     {
@@ -640,15 +658,6 @@
       "title": "BROWN RANG ❤💥 ( FREE FIRE CAPCUT EDIT ) 📲",
       "thumbnail": "https://i.ytimg.com/vi/kp2UB4Qzsq8/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/kp2UB4Qzsq8?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-05 21:37"
-    },
-    {
-      "id": "dIvAk_VlM3s",
-      "platform": "youtube",
-      "type": "short",
-      "title": "Gojo Eyes -  Fluxxwave「AMV」4k",
-      "thumbnail": "https://i.ytimg.com/vi/dIvAk_VlM3s/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/dIvAk_VlM3s?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-05 21:37"
     },
     {
@@ -775,15 +784,6 @@
       "title": "GTA 5 LIVE 🔥 #shortsfeed #shorts #gta5 #gaming",
       "thumbnail": "https://i.ytimg.com/vi/2vmvQKattJI/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/2vmvQKattJI?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-05 06:54"
-    },
-    {
-      "id": "MiIiHKHZPNA",
-      "platform": "youtube",
-      "type": "short",
-      "title": "100% Viral Your Shorts 😱 || How to grow gaming channel in 2024 - Garena Free Fire 🔥",
-      "thumbnail": "https://i.ytimg.com/vi/MiIiHKHZPNA/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/MiIiHKHZPNA?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-05 06:54"
     },
     {
