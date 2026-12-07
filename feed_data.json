@@ -1,6 +1,51 @@
 {
-  "last_updated": "07 Dec 2026, 03:56 AM",
+  "last_updated": "07 Dec 2026, 07:14 AM",
   "videos": [
+    {
+      "id": "skfF8FcUXhY",
+      "platform": "youtube",
+      "type": "video",
+      "title": "Tavenchi - Spotlight 🔥 FreeFire Highlights",
+      "thumbnail": "https://i.ytimg.com/vi/skfF8FcUXhY/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/skfF8FcUXhY?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-07 07:14"
+    },
+    {
+      "id": "D3YQUpE1h-M",
+      "platform": "youtube",
+      "type": "video",
+      "title": "LOADING...⏳",
+      "thumbnail": "https://i.ytimg.com/vi/D3YQUpE1h-M/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/D3YQUpE1h-M?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-07 07:14"
+    },
+    {
+      "id": "5vcRiX2Jtfc",
+      "platform": "youtube",
+      "type": "video",
+      "title": "MOVIMIENTOS INSANOS #2🎯🇧🇷 | Free Fire Highlights💥",
+      "thumbnail": "https://i.ytimg.com/vi/5vcRiX2Jtfc/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/5vcRiX2Jtfc?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-07 07:14"
+    },
+    {
+      "id": "rj8NjzF6fyE",
+      "platform": "youtube",
+      "type": "video",
+      "title": "KING OF GUN SYNC - Time Back | Rama PUBG Mobile",
+      "thumbnail": "https://i.ytimg.com/vi/rj8NjzF6fyE/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/rj8NjzF6fyE?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-07 07:14"
+    },
+    {
+      "id": "3AoDbiObmKI",
+      "platform": "youtube",
+      "type": "video",
+      "title": "Royalty⚡ | PUBG MOBILE Montage",
+      "thumbnail": "https://i.ytimg.com/vi/3AoDbiObmKI/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/3AoDbiObmKI?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-07 07:14"
+    },
     {
       "id": "oCs55ChY45s",
       "platform": "youtube",
@@ -17,15 +62,6 @@
       "title": "Shotgun Handcam ⚡️ iPhone 8 Plus | Free Fire Highlights 🇧🇷",
       "thumbnail": "https://i.ytimg.com/vi/xKwwiyALX5o/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/xKwwiyALX5o?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-07 03:56"
-    },
-    {
-      "id": "D3YQUpE1h-M",
-      "platform": "youtube",
-      "type": "video",
-      "title": "LOADING...⏳",
-      "thumbnail": "https://i.ytimg.com/vi/D3YQUpE1h-M/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/D3YQUpE1h-M?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-07 03:56"
     },
     {
@@ -47,30 +83,12 @@
       "added_at": "2026-12-07 03:56"
     },
     {
-      "id": "skfF8FcUXhY",
-      "platform": "youtube",
-      "type": "video",
-      "title": "Tavenchi - Spotlight 🔥 FreeFire Highlights",
-      "thumbnail": "https://i.ytimg.com/vi/skfF8FcUXhY/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/skfF8FcUXhY?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-07 00:43"
-    },
-    {
       "id": "3t8mtqBXtkY",
       "platform": "youtube",
       "type": "video",
       "title": "FreeFire : Highlight #12 Thank for 200k sub 💋",
       "thumbnail": "https://i.ytimg.com/vi/3t8mtqBXtkY/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/3t8mtqBXtkY?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-07 00:43"
-    },
-    {
-      "id": "rj8NjzF6fyE",
-      "platform": "youtube",
-      "type": "video",
-      "title": "KING OF GUN SYNC - Time Back | Rama PUBG Mobile",
-      "thumbnail": "https://i.ytimg.com/vi/rj8NjzF6fyE/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/rj8NjzF6fyE?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-07 00:43"
     },
     {
@@ -81,15 +99,6 @@
       "thumbnail": "https://i.ytimg.com/vi/clajpijmYhI/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/clajpijmYhI?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-06 21:37"
-    },
-    {
-      "id": "5vcRiX2Jtfc",
-      "platform": "youtube",
-      "type": "video",
-      "title": "MOVIMIENTOS INSANOS #2🎯🇧🇷 | Free Fire Highlights💥",
-      "thumbnail": "https://i.ytimg.com/vi/5vcRiX2Jtfc/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/5vcRiX2Jtfc?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-06 12:45"
     },
     {
       "id": "DzPtEqXRpBY",
@@ -135,15 +144,6 @@
       "thumbnail": "https://i.ytimg.com/vi/FOsgSECzk9s/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/FOsgSECzk9s?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-05 15:37"
-    },
-    {
-      "id": "3AoDbiObmKI",
-      "platform": "youtube",
-      "type": "video",
-      "title": "Royalty⚡ | PUBG MOBILE Montage",
-      "thumbnail": "https://i.ytimg.com/vi/3AoDbiObmKI/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/3AoDbiObmKI?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-05 06:54"
     },
     {
       "id": "f5i8g_Qjmvo",
@@ -418,13 +418,13 @@
   ],
   "shorts": [
     {
-      "id": "3orVSR-EKWA",
+      "id": "pn6ayf_LQZc",
       "platform": "youtube",
       "type": "short",
-      "title": "Sahiba Song Free Fire Montage ❤️ | Free Fire Song | Free Fire Status ",
-      "thumbnail": "https://i.ytimg.com/vi/3orVSR-EKWA/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/3orVSR-EKWA?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-07 03:56"
+      "title": "🔴 LIVE | Top 1 Grandmaster Push 🔥 | Free Fire Shorts Live #shorts #shortslive #freefire",
+      "thumbnail": "https://i.ytimg.com/vi/pn6ayf_LQZc/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/pn6ayf_LQZc?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-07 07:13"
     },
     {
       "id": "IBD012sNBDo",
@@ -433,7 +433,7 @@
       "title": "HABIBI🐪🔥 | Habibi Slowed Reverb | pubg montage edit | pubg WhatsApp status | pubg status |",
       "thumbnail": "https://i.ytimg.com/vi/IBD012sNBDo/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/IBD012sNBDo?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-07 03:56"
+      "added_at": "2026-12-07 07:13"
     },
     {
       "id": "bdFuAXURuSc",
@@ -442,7 +442,7 @@
       "title": "3 2 1 BANG | PUBG Mobile Best Editing",
       "thumbnail": "https://i.ytimg.com/vi/bdFuAXURuSc/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/bdFuAXURuSc?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-07 03:56"
+      "added_at": "2026-12-07 07:13"
     },
     {
       "id": "LyXcgjj1x2A",
@@ -451,7 +451,7 @@
       "title": "I am beggin - PUBG montage - gameplay edit🔥",
       "thumbnail": "https://i.ytimg.com/vi/LyXcgjj1x2A/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/LyXcgjj1x2A?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-07 03:56"
+      "added_at": "2026-12-07 07:13"
     },
     {
       "id": "eW8jmH116wM",
@@ -460,7 +460,7 @@
       "title": "Serena - Safari Best Beat Sync Edit Pubg Mobile Montage | Road to 100k | 69 JOKER",
       "thumbnail": "https://i.ytimg.com/vi/eW8jmH116wM/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/eW8jmH116wM?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-07 03:56"
+      "added_at": "2026-12-07 07:13"
     },
     {
       "id": "IeQJoUUYmso",
@@ -469,7 +469,7 @@
       "title": "Pubg Sad Status 💔||Bewafa Sad Status 🥀😓||Pubg WhatsApp Status",
       "thumbnail": "https://i.ytimg.com/vi/IeQJoUUYmso/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/IeQJoUUYmso?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-07 03:56"
+      "added_at": "2026-12-07 07:13"
     },
     {
       "id": "zI_Tw_rDjNM",
@@ -478,7 +478,7 @@
       "title": "How To Get ANIME Clips For Editing!",
       "thumbnail": "https://i.ytimg.com/vi/zI_Tw_rDjNM/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/zI_Tw_rDjNM?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-07 03:56"
+      "added_at": "2026-12-07 07:13"
     },
     {
       "id": "dIvAk_VlM3s",
@@ -487,7 +487,7 @@
       "title": "Gojo Eyes -  Fluxxwave「AMV」4k",
       "thumbnail": "https://i.ytimg.com/vi/dIvAk_VlM3s/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/dIvAk_VlM3s?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-07 03:56"
+      "added_at": "2026-12-07 07:13"
     },
     {
       "id": "ZBFAArD1SkQ",
@@ -496,6 +496,15 @@
       "title": "#shorts #gaming #viral #gamingclips",
       "thumbnail": "https://i.ytimg.com/vi/ZBFAArD1SkQ/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/ZBFAArD1SkQ?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-07 07:14"
+    },
+    {
+      "id": "3orVSR-EKWA",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Sahiba Song Free Fire Montage ❤️ | Free Fire Song | Free Fire Status ",
+      "thumbnail": "https://i.ytimg.com/vi/3orVSR-EKWA/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/3orVSR-EKWA?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-07 03:56"
     },
     {
