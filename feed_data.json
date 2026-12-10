@@ -1,5 +1,5 @@
 {
-  "last_updated": "10 Dec 2026, 04:30 PM",
+  "last_updated": "10 Dec 2026, 07:04 PM",
   "videos": [
     {
       "id": "skfF8FcUXhY",
@@ -8,7 +8,7 @@
       "title": "Tavenchi - Spotlight 🔥 FreeFire Highlights",
       "thumbnail": "https://i.ytimg.com/vi/skfF8FcUXhY/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/skfF8FcUXhY?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-10 16:30"
+      "added_at": "2026-12-10 19:04"
     },
     {
       "id": "D3YQUpE1h-M",
@@ -17,7 +17,7 @@
       "title": "LOADING...⏳",
       "thumbnail": "https://i.ytimg.com/vi/D3YQUpE1h-M/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/D3YQUpE1h-M?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-10 16:30"
+      "added_at": "2026-12-10 19:04"
     },
     {
       "id": "5vcRiX2Jtfc",
@@ -26,7 +26,16 @@
       "title": "MOVIMIENTOS INSANOS #2🎯🇧🇷 | Free Fire Highlights💥",
       "thumbnail": "https://i.ytimg.com/vi/5vcRiX2Jtfc/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/5vcRiX2Jtfc?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-10 16:30"
+      "added_at": "2026-12-10 19:04"
+    },
+    {
+      "id": "xKwwiyALX5o",
+      "platform": "youtube",
+      "type": "video",
+      "title": "Shotgun Handcam ⚡️ iPhone 8 Plus | Free Fire Highlights 🇧🇷",
+      "thumbnail": "https://i.ytimg.com/vi/xKwwiyALX5o/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/xKwwiyALX5o?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-10 19:04"
     },
     {
       "id": "rj8NjzF6fyE",
@@ -35,7 +44,7 @@
       "title": "KING OF GUN SYNC - Time Back | Rama PUBG Mobile",
       "thumbnail": "https://i.ytimg.com/vi/rj8NjzF6fyE/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/rj8NjzF6fyE?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-10 16:30"
+      "added_at": "2026-12-10 19:04"
     },
     {
       "id": "3AoDbiObmKI",
@@ -45,15 +54,6 @@
       "thumbnail": "https://i.ytimg.com/vi/3AoDbiObmKI/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/3AoDbiObmKI?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-10 16:30"
-    },
-    {
-      "id": "xKwwiyALX5o",
-      "platform": "youtube",
-      "type": "video",
-      "title": "Shotgun Handcam ⚡️ iPhone 8 Plus | Free Fire Highlights 🇧🇷",
-      "thumbnail": "https://i.ytimg.com/vi/xKwwiyALX5o/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/xKwwiyALX5o?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-10 13:26"
     },
     {
       "id": "FeWEdkckLaA",
@@ -481,13 +481,22 @@
   ],
   "shorts": [
     {
+      "id": "3orVSR-EKWA",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Sahiba Song Free Fire Montage ❤️ | Free Fire Song | Free Fire Status ",
+      "thumbnail": "https://i.ytimg.com/vi/3orVSR-EKWA/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/3orVSR-EKWA?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-10 19:03"
+    },
+    {
       "id": "IBD012sNBDo",
       "platform": "youtube",
       "type": "short",
       "title": "HABIBI🐪🔥 | Habibi Slowed Reverb | pubg montage edit | pubg WhatsApp status | pubg status |",
       "thumbnail": "https://i.ytimg.com/vi/IBD012sNBDo/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/IBD012sNBDo?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-10 16:30"
+      "added_at": "2026-12-10 19:03"
     },
     {
       "id": "bdFuAXURuSc",
@@ -496,7 +505,7 @@
       "title": "3 2 1 BANG | PUBG Mobile Best Editing",
       "thumbnail": "https://i.ytimg.com/vi/bdFuAXURuSc/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/bdFuAXURuSc?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-10 16:30"
+      "added_at": "2026-12-10 19:03"
     },
     {
       "id": "LyXcgjj1x2A",
@@ -505,7 +514,7 @@
       "title": "I am beggin - PUBG montage - gameplay edit🔥",
       "thumbnail": "https://i.ytimg.com/vi/LyXcgjj1x2A/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/LyXcgjj1x2A?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-10 16:30"
+      "added_at": "2026-12-10 19:03"
     },
     {
       "id": "eW8jmH116wM",
@@ -514,7 +523,43 @@
       "title": "Serena - Safari Best Beat Sync Edit Pubg Mobile Montage | Road to 100k | 69 JOKER",
       "thumbnail": "https://i.ytimg.com/vi/eW8jmH116wM/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/eW8jmH116wM?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-10 16:30"
+      "added_at": "2026-12-10 19:03"
+    },
+    {
+      "id": "96OHI4R9pm8",
+      "platform": "youtube",
+      "type": "short",
+      "title": "PUBG MOBILE | Core Circle Mode Clip Highlights #Shorts",
+      "thumbnail": "https://i.ytimg.com/vi/96OHI4R9pm8/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/96OHI4R9pm8?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-10 19:03"
+    },
+    {
+      "id": "9_VAGhAdne8",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Jujutsu Kaisen \"Toji\" - MONTAGEM RUGADA [Edit/AMV]!🔥",
+      "thumbnail": "https://i.ytimg.com/vi/9_VAGhAdne8/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/9_VAGhAdne8?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-10 19:03"
+    },
+    {
+      "id": "bRjmlxjPWDA",
+      "platform": "youtube",
+      "type": "short",
+      "title": "AAJ KHELENGE BGMI🔥#bgmi #shorts #shortsfeed #gaming #viral #trending",
+      "thumbnail": "https://i.ytimg.com/vi/bRjmlxjPWDA/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/bRjmlxjPWDA?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-10 19:04"
+    },
+    {
+      "id": "DWao_Okbqik",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Gameplay 🔥🎮 #Shorts #Gaming #Satisfying #Viral #Game #Fun",
+      "thumbnail": "https://i.ytimg.com/vi/DWao_Okbqik/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/DWao_Okbqik?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-10 19:04"
     },
     {
       "id": "lm47T73ARgI",
@@ -524,33 +569,6 @@
       "thumbnail": "https://i.ytimg.com/vi/lm47T73ARgI/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/lm47T73ARgI?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-10 16:30"
-    },
-    {
-      "id": "DWao_Okbqik",
-      "platform": "youtube",
-      "type": "short",
-      "title": "Gameplay 🔥🎮 #Shorts #Gaming #Satisfying #Viral #Game #Fun",
-      "thumbnail": "https://i.ytimg.com/vi/DWao_Okbqik/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/DWao_Okbqik?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-10 16:30"
-    },
-    {
-      "id": "3orVSR-EKWA",
-      "platform": "youtube",
-      "type": "short",
-      "title": "Sahiba Song Free Fire Montage ❤️ | Free Fire Song | Free Fire Status ",
-      "thumbnail": "https://i.ytimg.com/vi/3orVSR-EKWA/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/3orVSR-EKWA?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-10 13:25"
-    },
-    {
-      "id": "9_VAGhAdne8",
-      "platform": "youtube",
-      "type": "short",
-      "title": "Jujutsu Kaisen \"Toji\" - MONTAGEM RUGADA [Edit/AMV]!🔥",
-      "thumbnail": "https://i.ytimg.com/vi/9_VAGhAdne8/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/9_VAGhAdne8?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-10 13:25"
     },
     {
       "id": "q828Lc8GzCk",
@@ -595,15 +613,6 @@
       "title": "PUBG MOBILE | New X-Suit Phoenixtra X-Suit coming at 4/3",
       "thumbnail": "https://i.ytimg.com/vi/KcFwQdezw4o/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/KcFwQdezw4o?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-10 10:38"
-    },
-    {
-      "id": "96OHI4R9pm8",
-      "platform": "youtube",
-      "type": "short",
-      "title": "PUBG MOBILE | Core Circle Mode Clip Highlights #Shorts",
-      "thumbnail": "https://i.ytimg.com/vi/96OHI4R9pm8/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/96OHI4R9pm8?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-10 10:38"
     },
     {
