@@ -1,15 +1,6 @@
 {
-  "last_updated": "11 Dec 2026, 07:00 PM",
+  "last_updated": "11 Dec 2026, 09:56 PM",
   "videos": [
-    {
-      "id": "xKwwiyALX5o",
-      "platform": "youtube",
-      "type": "video",
-      "title": "Shotgun Handcam ⚡️ iPhone 8 Plus | Free Fire Highlights 🇧🇷",
-      "thumbnail": "https://i.ytimg.com/vi/xKwwiyALX5o/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/xKwwiyALX5o?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-11 19:00"
-    },
     {
       "id": "D3YQUpE1h-M",
       "platform": "youtube",
@@ -17,16 +8,16 @@
       "title": "LOADING...⏳",
       "thumbnail": "https://i.ytimg.com/vi/D3YQUpE1h-M/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/D3YQUpE1h-M?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-11 19:00"
+      "added_at": "2026-12-11 21:56"
     },
     {
-      "id": "nytyBQdL4KU",
+      "id": "xKwwiyALX5o",
       "platform": "youtube",
       "type": "video",
-      "title": "Inimitable! FREE FIRE TOURNAMENT HIGHLIGHTS | Insane Clips 💀☝️",
-      "thumbnail": "https://i.ytimg.com/vi/nytyBQdL4KU/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/nytyBQdL4KU?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-11 19:00"
+      "title": "Shotgun Handcam ⚡️ iPhone 8 Plus | Free Fire Highlights 🇧🇷",
+      "thumbnail": "https://i.ytimg.com/vi/xKwwiyALX5o/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/xKwwiyALX5o?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-11 21:56"
     },
     {
       "id": "FeWEdkckLaA",
@@ -35,7 +26,25 @@
       "title": "Pain 💉 (Free Fire Highlights Montage)",
       "thumbnail": "https://i.ytimg.com/vi/FeWEdkckLaA/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/FeWEdkckLaA?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-11 19:00"
+      "added_at": "2026-12-11 21:56"
+    },
+    {
+      "id": "nytyBQdL4KU",
+      "platform": "youtube",
+      "type": "video",
+      "title": "Inimitable! FREE FIRE TOURNAMENT HIGHLIGHTS | Insane Clips 💀☝️",
+      "thumbnail": "https://i.ytimg.com/vi/nytyBQdL4KU/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/nytyBQdL4KU?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-11 21:56"
+    },
+    {
+      "id": "rj8NjzF6fyE",
+      "platform": "youtube",
+      "type": "video",
+      "title": "KING OF GUN SYNC - Time Back | Rama PUBG Mobile",
+      "thumbnail": "https://i.ytimg.com/vi/rj8NjzF6fyE/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/rj8NjzF6fyE?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-11 21:56"
     },
     {
       "id": "WtOEYQyE2vM",
@@ -71,15 +80,6 @@
       "title": "MOVIMIENTOS INSANOS #2🎯🇧🇷 | Free Fire Highlights💥",
       "thumbnail": "https://i.ytimg.com/vi/5vcRiX2Jtfc/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/5vcRiX2Jtfc?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-11 16:23"
-    },
-    {
-      "id": "rj8NjzF6fyE",
-      "platform": "youtube",
-      "type": "video",
-      "title": "KING OF GUN SYNC - Time Back | Rama PUBG Mobile",
-      "thumbnail": "https://i.ytimg.com/vi/rj8NjzF6fyE/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/rj8NjzF6fyE?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-11 16:23"
     },
     {
@@ -508,13 +508,94 @@
   ],
   "shorts": [
     {
+      "id": "q828Lc8GzCk",
+      "platform": "youtube",
+      "type": "short",
+      "title": "😈 M1887 KING 👑 | BOOM SHAKA × FREE FIRE | Insane Shotgun Edit😎👿 || Music Editing Video|| #freefire ",
+      "thumbnail": "https://i.ytimg.com/vi/q828Lc8GzCk/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/q828Lc8GzCk?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-11 21:56"
+    },
+    {
+      "id": "4oyGHNYr6DU",
+      "platform": "youtube",
+      "type": "short",
+      "title": "How to do sky edit in inshot free fire video.#editing",
+      "thumbnail": "https://i.ytimg.com/vi/4oyGHNYr6DU/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/4oyGHNYr6DU?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-11 21:56"
+    },
+    {
       "id": "IBD012sNBDo",
       "platform": "youtube",
       "type": "short",
       "title": "HABIBI🐪🔥 | Habibi Slowed Reverb | pubg montage edit | pubg WhatsApp status | pubg status |",
       "thumbnail": "https://i.ytimg.com/vi/IBD012sNBDo/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/IBD012sNBDo?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-11 19:00"
+      "added_at": "2026-12-11 21:56"
+    },
+    {
+      "id": "0MXNXoX7rO0",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Gourav Choudhary pubg video 🔥 |pubg shayari| pubg | pubgmobile |Attitude| tranding pubg | Gouravch2",
+      "thumbnail": "https://i.ytimg.com/vi/0MXNXoX7rO0/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/0MXNXoX7rO0?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-11 21:56"
+    },
+    {
+      "id": "IeQJoUUYmso",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Pubg Sad Status 💔||Bewafa Sad Status 🥀😓||Pubg WhatsApp Status",
+      "thumbnail": "https://i.ytimg.com/vi/IeQJoUUYmso/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/IeQJoUUYmso?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-11 21:56"
+    },
+    {
+      "id": "96OHI4R9pm8",
+      "platform": "youtube",
+      "type": "short",
+      "title": "PUBG MOBILE | Core Circle Mode Clip Highlights #Shorts",
+      "thumbnail": "https://i.ytimg.com/vi/96OHI4R9pm8/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/96OHI4R9pm8?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-11 21:56"
+    },
+    {
+      "id": "CD_S4xBs3UQ",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Ao x Hairi cute lovely romantic kiss😘 scene😍 || Anime Kiss Scene @a-kun_",
+      "thumbnail": "https://i.ytimg.com/vi/CD_S4xBs3UQ/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/CD_S4xBs3UQ?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-11 21:56"
+    },
+    {
+      "id": "ieUnd-UeJcg",
+      "platform": "youtube",
+      "type": "short",
+      "title": "𝗠𝗲 𝗾𝘂𝗲𝗱𝗼 𝘅 𝗔𝗻𝗶𝗺𝗲 𝗪𝗮𝗶𝗳𝘂'𝘀 | 𝗗𝗶𝗴𝗶𝗱𝗶𝗴𝗶𝗱𝗮 𝗧𝗿𝗲𝗻𝗱 ",
+      "thumbnail": "https://i.ytimg.com/vi/ieUnd-UeJcg/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/ieUnd-UeJcg?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-11 21:56"
+    },
+    {
+      "id": "rH2KdHanwpM",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Anime Dance 💃 Edit (AMV) - Levitating 2k Subs 🥳 (4k 60fps)",
+      "thumbnail": "https://i.ytimg.com/vi/rH2KdHanwpM/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/rH2KdHanwpM?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-11 21:56"
+    },
+    {
+      "id": "MiIiHKHZPNA",
+      "platform": "youtube",
+      "type": "short",
+      "title": "100% Viral Your Shorts 😱 || How to grow gaming channel in 2024 - Garena Free Fire 🔥",
+      "thumbnail": "https://i.ytimg.com/vi/MiIiHKHZPNA/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/MiIiHKHZPNA?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-11 21:56"
     },
     {
       "id": "bdFuAXURuSc",
@@ -553,24 +634,6 @@
       "added_at": "2026-12-11 19:00"
     },
     {
-      "id": "4oyGHNYr6DU",
-      "platform": "youtube",
-      "type": "short",
-      "title": "How to do sky edit in inshot free fire video.#editing",
-      "thumbnail": "https://i.ytimg.com/vi/4oyGHNYr6DU/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/4oyGHNYr6DU?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-11 16:23"
-    },
-    {
-      "id": "q828Lc8GzCk",
-      "platform": "youtube",
-      "type": "short",
-      "title": "😈 M1887 KING 👑 | BOOM SHAKA × FREE FIRE | Insane Shotgun Edit😎👿 || Music Editing Video|| #freefire ",
-      "thumbnail": "https://i.ytimg.com/vi/q828Lc8GzCk/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/q828Lc8GzCk?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-11 16:23"
-    },
-    {
       "id": "IW2GecS3gFc",
       "platform": "youtube",
       "type": "short",
@@ -586,15 +649,6 @@
       "title": "ROXANNE - PUBG MOBILE",
       "thumbnail": "https://i.ytimg.com/vi/fi78FsklzUE/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/fi78FsklzUE?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-11 16:23"
-    },
-    {
-      "id": "96OHI4R9pm8",
-      "platform": "youtube",
-      "type": "short",
-      "title": "PUBG MOBILE | Core Circle Mode Clip Highlights #Shorts",
-      "thumbnail": "https://i.ytimg.com/vi/96OHI4R9pm8/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/96OHI4R9pm8?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-11 16:23"
     },
     {
@@ -616,15 +670,6 @@
       "added_at": "2026-12-11 16:23"
     },
     {
-      "id": "rH2KdHanwpM",
-      "platform": "youtube",
-      "type": "short",
-      "title": "Anime Dance 💃 Edit (AMV) - Levitating 2k Subs 🥳 (4k 60fps)",
-      "thumbnail": "https://i.ytimg.com/vi/rH2KdHanwpM/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/rH2KdHanwpM?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-11 16:23"
-    },
-    {
       "id": "zI_Tw_rDjNM",
       "platform": "youtube",
       "type": "short",
@@ -640,15 +685,6 @@
       "title": "Gojo - Timeless [Edit/AMV] 4k",
       "thumbnail": "https://i.ytimg.com/vi/lze2HJlbwEE/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/lze2HJlbwEE?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-11 13:13"
-    },
-    {
-      "id": "MiIiHKHZPNA",
-      "platform": "youtube",
-      "type": "short",
-      "title": "100% Viral Your Shorts 😱 || How to grow gaming channel in 2024 - Garena Free Fire 🔥",
-      "thumbnail": "https://i.ytimg.com/vi/MiIiHKHZPNA/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/MiIiHKHZPNA?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-11 13:13"
     },
     {
@@ -676,15 +712,6 @@
       "title": "Kabhi Jo Badal Barse | Free Fire WhatsApp Status | Free Fire Sad Status | Wave Ff",
       "thumbnail": "https://i.ytimg.com/vi/rFQoI9bQstI/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/rFQoI9bQstI?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-11 04:29"
-    },
-    {
-      "id": "IeQJoUUYmso",
-      "platform": "youtube",
-      "type": "short",
-      "title": "Pubg Sad Status 💔||Bewafa Sad Status 🥀😓||Pubg WhatsApp Status",
-      "thumbnail": "https://i.ytimg.com/vi/IeQJoUUYmso/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/IeQJoUUYmso?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-11 04:29"
     },
     {
@@ -1255,30 +1282,12 @@
       "added_at": "2026-12-01 04:47"
     },
     {
-      "id": "CD_S4xBs3UQ",
-      "platform": "youtube",
-      "type": "short",
-      "title": "Ao x Hairi cute lovely romantic kiss😘 scene😍 || Anime Kiss Scene @a-kun_",
-      "thumbnail": "https://i.ytimg.com/vi/CD_S4xBs3UQ/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/CD_S4xBs3UQ?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-01 04:47"
-    },
-    {
       "id": "2me-iDUarw0",
       "platform": "youtube",
       "type": "short",
       "title": "Giant Anime Girl Destroys the City 😱🏙️ #Shorts",
       "thumbnail": "https://i.ytimg.com/vi/2me-iDUarw0/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/2me-iDUarw0?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-01 04:47"
-    },
-    {
-      "id": "ieUnd-UeJcg",
-      "platform": "youtube",
-      "type": "short",
-      "title": "𝗠𝗲 𝗾𝘂𝗲𝗱𝗼 𝘅 𝗔𝗻𝗶𝗺𝗲 𝗪𝗮𝗶𝗳𝘂'𝘀 | 𝗗𝗶𝗴𝗶𝗱𝗶𝗴𝗶𝗱𝗮 𝗧𝗿𝗲𝗻𝗱 ",
-      "thumbnail": "https://i.ytimg.com/vi/ieUnd-UeJcg/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/ieUnd-UeJcg?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-01 04:47"
     },
     {
