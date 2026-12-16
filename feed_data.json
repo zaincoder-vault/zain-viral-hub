@@ -1,15 +1,6 @@
 {
-  "last_updated": "16 Dec 2026, 03:30 AM",
+  "last_updated": "16 Dec 2026, 06:36 AM",
   "videos": [
-    {
-      "id": "xKwwiyALX5o",
-      "platform": "youtube",
-      "type": "video",
-      "title": "Shotgun Handcam ⚡️ iPhone 8 Plus | Free Fire Highlights 🇧🇷",
-      "thumbnail": "https://i.ytimg.com/vi/xKwwiyALX5o/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/xKwwiyALX5o?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-16 03:30"
-    },
     {
       "id": "D3YQUpE1h-M",
       "platform": "youtube",
@@ -17,16 +8,16 @@
       "title": "LOADING...⏳",
       "thumbnail": "https://i.ytimg.com/vi/D3YQUpE1h-M/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/D3YQUpE1h-M?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-16 03:30"
+      "added_at": "2026-12-16 06:35"
     },
     {
-      "id": "bP1fpdIytsw",
+      "id": "xKwwiyALX5o",
       "platform": "youtube",
       "type": "video",
-      "title": "FreeFire : Highlight #33 Satisfactory🤍",
-      "thumbnail": "https://i.ytimg.com/vi/bP1fpdIytsw/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/bP1fpdIytsw?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-16 03:30"
+      "title": "Shotgun Handcam ⚡️ iPhone 8 Plus | Free Fire Highlights 🇧🇷",
+      "thumbnail": "https://i.ytimg.com/vi/xKwwiyALX5o/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/xKwwiyALX5o?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-16 06:35"
     },
     {
       "id": "FeWEdkckLaA",
@@ -35,7 +26,16 @@
       "title": "Pain 💉 (Free Fire Highlights Montage)",
       "thumbnail": "https://i.ytimg.com/vi/FeWEdkckLaA/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/FeWEdkckLaA?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-16 03:30"
+      "added_at": "2026-12-16 06:35"
+    },
+    {
+      "id": "bP1fpdIytsw",
+      "platform": "youtube",
+      "type": "video",
+      "title": "FreeFire : Highlight #33 Satisfactory🤍",
+      "thumbnail": "https://i.ytimg.com/vi/bP1fpdIytsw/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/bP1fpdIytsw?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-16 06:35"
     },
     {
       "id": "rj8NjzF6fyE",
@@ -44,7 +44,7 @@
       "title": "KING OF GUN SYNC - Time Back | Rama PUBG Mobile",
       "thumbnail": "https://i.ytimg.com/vi/rj8NjzF6fyE/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/rj8NjzF6fyE?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-16 03:30"
+      "added_at": "2026-12-16 06:35"
     },
     {
       "id": "JnyoyIfT5CQ",
@@ -571,6 +571,60 @@
   ],
   "shorts": [
     {
+      "id": "IBD012sNBDo",
+      "platform": "youtube",
+      "type": "short",
+      "title": "HABIBI🐪🔥 | Habibi Slowed Reverb | pubg montage edit | pubg WhatsApp status | pubg status |",
+      "thumbnail": "https://i.ytimg.com/vi/IBD012sNBDo/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/IBD012sNBDo?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-16 06:35"
+    },
+    {
+      "id": "bdFuAXURuSc",
+      "platform": "youtube",
+      "type": "short",
+      "title": "3 2 1 BANG | PUBG Mobile Best Editing",
+      "thumbnail": "https://i.ytimg.com/vi/bdFuAXURuSc/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/bdFuAXURuSc?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-16 06:35"
+    },
+    {
+      "id": "LyXcgjj1x2A",
+      "platform": "youtube",
+      "type": "short",
+      "title": "I am beggin - PUBG montage - gameplay edit🔥",
+      "thumbnail": "https://i.ytimg.com/vi/LyXcgjj1x2A/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/LyXcgjj1x2A?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-16 06:35"
+    },
+    {
+      "id": "eW8jmH116wM",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Serena - Safari Best Beat Sync Edit Pubg Mobile Montage | Road to 100k | 69 JOKER",
+      "thumbnail": "https://i.ytimg.com/vi/eW8jmH116wM/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/eW8jmH116wM?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-16 06:35"
+    },
+    {
+      "id": "96OHI4R9pm8",
+      "platform": "youtube",
+      "type": "short",
+      "title": "PUBG MOBILE | Core Circle Mode Clip Highlights #Shorts",
+      "thumbnail": "https://i.ytimg.com/vi/96OHI4R9pm8/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/96OHI4R9pm8?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-16 06:35"
+    },
+    {
+      "id": "9_VAGhAdne8",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Jujutsu Kaisen \"Toji\" - MONTAGEM RUGADA [Edit/AMV]!🔥",
+      "thumbnail": "https://i.ytimg.com/vi/9_VAGhAdne8/hqdefault.jpg",
+      "embed_url": "https://www.youtube.com/embed/9_VAGhAdne8?autoplay=1&rel=0&modestbranding=1",
+      "added_at": "2026-12-16 06:35"
+    },
+    {
       "id": "kp2UB4Qzsq8",
       "platform": "youtube",
       "type": "short",
@@ -580,66 +634,12 @@
       "added_at": "2026-12-16 03:30"
     },
     {
-      "id": "IBD012sNBDo",
-      "platform": "youtube",
-      "type": "short",
-      "title": "HABIBI🐪🔥 | Habibi Slowed Reverb | pubg montage edit | pubg WhatsApp status | pubg status |",
-      "thumbnail": "https://i.ytimg.com/vi/IBD012sNBDo/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/IBD012sNBDo?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-16 03:30"
-    },
-    {
-      "id": "bdFuAXURuSc",
-      "platform": "youtube",
-      "type": "short",
-      "title": "3 2 1 BANG | PUBG Mobile Best Editing",
-      "thumbnail": "https://i.ytimg.com/vi/bdFuAXURuSc/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/bdFuAXURuSc?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-16 03:30"
-    },
-    {
-      "id": "LyXcgjj1x2A",
-      "platform": "youtube",
-      "type": "short",
-      "title": "I am beggin - PUBG montage - gameplay edit🔥",
-      "thumbnail": "https://i.ytimg.com/vi/LyXcgjj1x2A/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/LyXcgjj1x2A?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-16 03:30"
-    },
-    {
-      "id": "eW8jmH116wM",
-      "platform": "youtube",
-      "type": "short",
-      "title": "Serena - Safari Best Beat Sync Edit Pubg Mobile Montage | Road to 100k | 69 JOKER",
-      "thumbnail": "https://i.ytimg.com/vi/eW8jmH116wM/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/eW8jmH116wM?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-16 03:30"
-    },
-    {
       "id": "fi78FsklzUE",
       "platform": "youtube",
       "type": "short",
       "title": "ROXANNE - PUBG MOBILE",
       "thumbnail": "https://i.ytimg.com/vi/fi78FsklzUE/hqdefault.jpg",
       "embed_url": "https://www.youtube.com/embed/fi78FsklzUE?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-16 03:30"
-    },
-    {
-      "id": "96OHI4R9pm8",
-      "platform": "youtube",
-      "type": "short",
-      "title": "PUBG MOBILE | Core Circle Mode Clip Highlights #Shorts",
-      "thumbnail": "https://i.ytimg.com/vi/96OHI4R9pm8/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/96OHI4R9pm8?autoplay=1&rel=0&modestbranding=1",
-      "added_at": "2026-12-16 03:30"
-    },
-    {
-      "id": "9_VAGhAdne8",
-      "platform": "youtube",
-      "type": "short",
-      "title": "Jujutsu Kaisen \"Toji\" - MONTAGEM RUGADA [Edit/AMV]!🔥",
-      "thumbnail": "https://i.ytimg.com/vi/9_VAGhAdne8/hqdefault.jpg",
-      "embed_url": "https://www.youtube.com/embed/9_VAGhAdne8?autoplay=1&rel=0&modestbranding=1",
       "added_at": "2026-12-16 03:30"
     },
     {
